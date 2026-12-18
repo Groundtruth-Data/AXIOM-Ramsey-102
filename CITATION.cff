@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this research announcement."
+title: "A reported lower bound of 102 for R(5,5;3)"
+authors:
+  - family-names: Fritz
+    given-names: Zachary
+    affiliation: AXIOM Engine Research
+version: "1.0.0"
+repository-code: https://github.com/Groundtruth-Data/AXIOM-Ramsey-102
